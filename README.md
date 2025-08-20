@@ -56,7 +56,7 @@ Durante el EDA se obtuvieron varios insights importantes:
 
    ![Matriz de Correlación](visualizations/correlation_matrix.png)
 
-4. **Importancia de Variables (Random Forest):** tipo de contrato, tenure y servicios adicionales como seguridad y soporte técnico son los factores más influyentes.
+4. **Importancia de Variables:** tipo de contrato, tenure y servicios adicionales como seguridad y soporte técnico son los factores más influyentes.
 
    ![Importancia de Variables](visualizations/feature_importance.png)
 
