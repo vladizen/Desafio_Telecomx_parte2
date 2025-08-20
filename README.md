@@ -48,6 +48,7 @@ Durante el EDA se obtuvieron varios insights importantes:
    ![Distribución de Churn](visualizations/churn_distribution.png)
 
 2. **Relación de Tenure con Churn:** clientes con menor tiempo en la compañía presentan mayor probabilidad de cancelar.
+   ![Relación de Tenure con Churn](visualizations/tenure_churn.png)
 
 3. **Matriz de Correlaciones:** se identificaron variables fuertemente relacionadas, como cargos totales con tiempo de contrato.
    ![Matriz de Correlación](visualizations/correlation_matrix.png)
