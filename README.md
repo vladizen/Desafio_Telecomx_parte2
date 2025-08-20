@@ -45,15 +45,19 @@ telecomx_cleaned_data.csv: El archivo CSV que contiene los datos de clientes uti
 Durante el EDA se obtuvieron varios insights importantes:
 
 1. **Distribución del Churn:** se observó un desbalance moderado (más clientes que permanecen que clientes que cancelan).
+
    ![Distribución de Churn](visualizations/churn_distribution.png)
 
 2. **Relación de Tenure con Churn:** clientes con menor tiempo en la compañía presentan mayor probabilidad de cancelar.
+
    ![Relación de Tenure con Churn](visualizations/tenure_churn.png)
 
 3. **Matriz de Correlaciones:** se identificaron variables fuertemente relacionadas, como cargos totales con tiempo de contrato.
+
    ![Matriz de Correlación](visualizations/correlation_matrix.png)
 
 4. **Importancia de Variables (Random Forest):** tipo de contrato, tenure y servicios adicionales como seguridad y soporte técnico son los factores más influyentes.
+
    ![Importancia de Variables](visualizations/feature_importance.png)
 
 ---
